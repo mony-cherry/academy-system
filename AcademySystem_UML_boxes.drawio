@@ -1,0 +1,37 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0" version="29.6.0">
+  <diagram name="AcademySystem UML" id="0">
+    <mxGraphModel dx="1034" dy="564" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" style="shape=rectangle;whiteSpace=wrap;html=1;rounded=0;strokeColor=#000000;fillColor=#ffffff;" value="&lt;b&gt;Student&lt;/b&gt;&lt;hr/&gt;+ id: int&lt;br/&gt;+ name: String&lt;br/&gt;+ lastName: String&lt;br/&gt;+ email: String&lt;br/&gt;+ phone: String&lt;br/&gt;+ address: String&lt;br/&gt;+ status: boolean&lt;hr/&gt;+ createStudent(student): void&lt;br/&gt;+ getStudentById(int id): void&lt;br/&gt;+ getAllStudents(): List&lt;Student&gt;&lt;br/&gt;+ updateStudent(Student): Student&lt;br/&gt;+ deleteStudent(int id): void" vertex="1">
+          <mxGeometry height="235" width="240" x="410" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="3" parent="1" style="shape=rectangle;whiteSpace=wrap;html=1;rounded=0;strokeColor=#000000;fillColor=#ffffff;" value="&lt;b&gt;Teacher&lt;/b&gt;&lt;hr/&gt;+ id: int&lt;br/&gt;+ name: String&lt;br/&gt;+ email: String&lt;br/&gt;+ phone: String&lt;br/&gt;+ speciality: String&lt;br/&gt;+ salary: double&lt;br/&gt;+ hireDate: int&lt;br/&gt;+ status: boolean&lt;hr/&gt;+ createTeacher(): void&lt;br/&gt;+ updateTeacher(): void&lt;br/&gt;+ deleteTeacher(): void" vertex="1">
+          <mxGeometry height="240" width="220" x="780" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="K-DkdpB7XzhFLOn3P9G7-13" edge="1" parent="1" source="4" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="4" parent="1" style="shape=rectangle;whiteSpace=wrap;html=1;rounded=0;strokeColor=#000000;fillColor=#ffffff;" value="&lt;b&gt;School&lt;/b&gt;&lt;hr/&gt;+ id: int&lt;br/&gt;+ name: String&lt;br/&gt;+ address: String&lt;br/&gt;+ phone: String&lt;br/&gt;+ email: String&lt;br/&gt;+ headMaster: String&lt;hr/&gt;+ createSchool(): void&lt;br/&gt;+ updateSchool(): void&lt;br/&gt;+ deleteSchool(): void" vertex="1">
+          <mxGeometry height="230" width="210" x="80" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="5" parent="1" style="shape=rectangle;whiteSpace=wrap;html=1;rounded=0;strokeColor=#000000;fillColor=#ffffff;" value="&lt;b&gt;Course&lt;/b&gt;&lt;hr/&gt;+ id: int&lt;br/&gt;+ name: String&lt;br/&gt;+ program: String&lt;br/&gt;+ description: String&lt;br/&gt;+ startDate: int&lt;br/&gt;+ finalDate: int&lt;hr/&gt;+ createCourse(): void&lt;br/&gt;+ updateCourse(): void&lt;br/&gt;+ deleteCourse(): void" vertex="1">
+          <mxGeometry height="230" width="220" x="760" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="6" parent="1" style="shape=rectangle;whiteSpace=wrap;html=1;rounded=0;strokeColor=#000000;fillColor=#ffffff;" value="&lt;b&gt;Classroom&lt;/b&gt;&lt;hr/&gt;+ id: int&lt;br/&gt;+ name: String&lt;br/&gt;+ capacity: int&lt;br/&gt;+ building: String&lt;br/&gt;+ floor: int&lt;hr/&gt;+ createClassroom(): void&lt;br/&gt;+ updateClassroom(): void&lt;br/&gt;+ deleteClassroom(): void" vertex="1">
+          <mxGeometry height="230" width="220" x="90" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="K-DkdpB7XzhFLOn3P9G7-15" edge="1" parent="1" source="4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=-0.017;entryY=0.46;entryDx=0;entryDy=0;entryPerimeter=0;" target="2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="K-DkdpB7XzhFLOn3P9G7-16" edge="1" parent="1" source="2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=-0.013;entryY=0.177;entryDx=0;entryDy=0;entryPerimeter=0;" target="5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="K-DkdpB7XzhFLOn3P9G7-17" edge="1" parent="1" source="5" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.993;entryY=0.45;entryDx=0;entryDy=0;entryPerimeter=0;" target="6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
